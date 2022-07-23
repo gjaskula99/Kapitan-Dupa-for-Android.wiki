@@ -1,6 +1,6 @@
 # TODO
 
-* Usunięcie TopBara
-* Dodanie nowych dźwięków
-* Licznik punktów
-* Poprawienie przycisków
+* TopBar remove
+* New sounds
+* Score display
+* Buttons rework
