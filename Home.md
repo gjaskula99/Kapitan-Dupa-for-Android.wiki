@@ -1,8 +1,8 @@
 # TODO
 
-* TopBar remove
+* ~~TopBar remove~~
 * New sounds
-* Score display
-* Buttons rework
-* Rework lifecycle
-* Set up back button
+* ~~Score display~~
+* ~~Buttons rework~~
+* ~~Rework lifecycle~~
+* ~~Set up back button~~
