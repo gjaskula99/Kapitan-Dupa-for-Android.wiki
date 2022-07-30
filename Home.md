@@ -8,3 +8,4 @@
 * ~~Set up back button~~
 * ~~Stages rework~~
 * ~~Game over based on points~~
+* Add app icon XD
