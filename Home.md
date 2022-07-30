@@ -7,4 +7,4 @@
 * ~~Rework lifecycle~~
 * ~~Set up back button~~
 * ~~Stages rework~~
-* ~~Gamę over based on points~~
+* ~~Game over based on points~~
